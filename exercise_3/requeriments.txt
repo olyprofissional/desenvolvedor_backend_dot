@@ -1,0 +1,8 @@
+# Core ML & Vector Processing (Versões estáveis homologadas)
+torch==2.5.1 --hash=sha256:... [Opcional: Usar hashes em produção real para segurança de supply chain]
+transformers==4.49.0
+faiss-cpu==1.8.0.post1
+numpy==1.26.4
+
+# Tipagem Avançada e Utilitários de Performance
+typing-extensions>=4.10.0
